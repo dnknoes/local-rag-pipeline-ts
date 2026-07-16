@@ -1,0 +1,21 @@
+# Dependencies / build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Generated at ingest time (metadata index)
+data/kb-manifest.json
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp

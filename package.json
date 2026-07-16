@@ -1,0 +1,32 @@
+{
+  "name": "local-rag-pipeline-ts",
+  "version": "0.1.0",
+  "description": "A small, framework-free TypeScript RAG pipeline for a local Markdown/text knowledge base: chunk documents, embed them with Ollama, store and query them in Chroma.",
+  "license": "MIT",
+  "author": "dnknoes",
+  "keywords": [
+    "rag",
+    "retrieval-augmented-generation",
+    "embeddings",
+    "ollama",
+    "chroma",
+    "vector-search",
+    "typescript",
+    "knowledge-base"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "kb:ingest": "tsx scripts/ingest-kb.ts",
+    "kb:status": "tsx scripts/kb-status.ts",
+    "kb:query": "tsx scripts/kb-query.ts",
+    "kb:wipe": "tsx scripts/kb-wipe.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.8.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  }
+}
